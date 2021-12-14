@@ -52,7 +52,7 @@ In a study related to actual self-esteem, as a result of writing a diary every d
 
 * Implementation
 
-We have built a web server. The web server created APIs made of FLASK in EC2 through DOCKER files, created DOCKER images, used them as containers, distributed them, and made HTTP requests in Android studios to communicate with the server.  MySQL of AWS RDS was used as a database.
+We have built a web server. The web server created APIs made of FLASK in EC2 through DOCKER files, created DOCKER images, used them as containers, distributed them, and made HTTP requests in Android studios to communicate with the server.  MySQL of AWS RDS was used as a database.<br>
 (*Our Server github repository : https://github.com/jaehyuck521/STW-server/wiki)
 
 ***
@@ -63,14 +63,13 @@ During the user and chatbot talk, if the emotion analysis model detect depressin
 
 * Background
 
-We have prepared a chatbot function for those who do not have an acquaintance to share their concerns with, and those who are reluctant to share their concerns with them. According to a psychiatrist, there are three principles for consolation. The chatbot utterance part of the dataset we used includes them , so we expect the effect of sympathizing with and comforting the user's words appropriately for the situation.
+We have prepared a chatbot function for those who do not have an acquaintance to share their concerns with, and those who are reluctant to share their concerns with them. According to a psychiatrist, there are three principles for consolation. The chatbot utterance part of the dataset we used includes them , so we expect the effect of sympathizing with and comforting the user's words appropriately for the situation.<br>
 (*Reference : http://www.psychiatricnews.net/news/articleView.html?idxno=9111)
 
 * Implementation
 
 We let the chatbot model learned based on Tensorflow and saved the model. We will upload this model to the ec2 server and link Android studios. 
-The emotion classification model to automatically operate with bad memories in the chatbot was taught with a dataset containing 30,000 utterances and emotions. The learning was conducted using GRU. We set standards for various emotions and divided them, and we learned the model by dividing the general emotions that would be sent to the bad memory eraser by 0 and not by 1.
-
+The emotion classification model to automatically operate with bad memories in the chatbot was taught with a dataset containing 30,000 utterances and emotions. The learning was conducted using GRU. We set standards for various emotions and divided them, and we learned the model by dividing the general emotions that would be sent to the bad memory eraser by 0 and not by 1.<br>
 (*Our chatbot github repository : https://github.com/jaehyuck521/Graduation-Project-chatbot-/wiki)
 
 ***
