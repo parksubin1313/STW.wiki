@@ -1,16 +1,15 @@
 ***
-# Rungether
+# Share the worry
 
 ![로고](https://user-images.githubusercontent.com/94924853/145967427-f871700f-4ff6-47e6-b090-26e37d9ee4e0.png)
 
-**Rungether** is the web game developed in JavaScript.<br><br>
-It is a project conducted in subject **_Computer Graphics of department of Software of Gachon university._**<br>
+**Share the worry** is the application developed in Android studio.<br><br>
+It is a **Graduation Project** of department of Software of Gachon university._**<br>
 ***
 # Description
 
-**Rungether** is the running game.<br><br>
-Player should avoid obstacles while running and do not fall off the lane.<br><br>
-The longer the running time, the higher the score, so player can compete for the score.
+**Share the worry** is the applicatoin that help people in their 20s who live with a lot of worries to gain the will and confidence to solve their own problems.<br><br>
+We have three fuctions, the Bad Memory Eraser(나쁜 기억 지우개), Diary and Chatbot.<br><br>
 ***
 # Features
 
@@ -395,10 +394,8 @@ Clone this repository and then open 'display.html' in the browser.<br><br>
 You should open 'display.html' through Web Server.
 ***
 # Member Information
-Team C
 
-- 최형인 llodhigh@gmail.com
-- 박수빈 wlqkr23_@naver.com
-- 임채윤 lcu1027@gmail.com  
-- 채정인 ksh06293@naver.com
+- 장재혁 jjwjjw215@gmail.com
+- 박수빈 wlqkr23@gachon.ac.kr
+- 백현정 hmuy913@gachon.ac.kr
 
