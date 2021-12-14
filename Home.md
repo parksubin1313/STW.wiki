@@ -9,9 +9,12 @@ It is a **_Graduation Project of department of Software of Gachon university._**
 # Description
 
 **Share the worry** is the applicatoin that help people in their 20s who live with a lot of worries to gain the will and confidence to solve their own problems.<br><br>
-We have three fuctions, the Bad Memory Eraser(나쁜 기억 지우개), Diary and Chatbot.<br><br>
+We have three fuctions, the bad memory eraser(나쁜 기억 지우개), Diary and Chatbot.<br><br>
 ***
-# the Bad Memory Eraser(나쁜 기억 지우개)
+# The Bad Memory Eraser (나쁜 기억 지우개)
+
+![Screenshot_1639313585](https://user-images.githubusercontent.com/94924853/145969650-1d1ba41c-0fd5-447c-b6cc-3d331dc4dbeb.png) ![Screenshot_1639312607](https://user-images.githubusercontent.com/94924853/145969652-1d40749a-49d7-477f-8afc-42fdea157ba5.png)
+
 
 * Backgroud
 
