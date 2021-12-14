@@ -1,9 +1,7 @@
 ***
 # Rungether
 
-![diplay](https://user-images.githubusercontent.com/80996046/141610263-82c16730-2a47-4963-af0d-8b7f48f36f56.PNG)
-![gameAlone](https://user-images.githubusercontent.com/80996046/141610287-800db5bf-c69b-4c64-9cfe-eb2d5c4815e8.PNG)
-![gameTogether](https://user-images.githubusercontent.com/80996046/141610288-56e0bc72-d2ab-48b1-810f-b091a57ed1cb.png)
+![로고](https://user-images.githubusercontent.com/94924853/145967427-f871700f-4ff6-47e6-b090-26e37d9ee4e0.png)
 
 **Rungether** is the web game developed in JavaScript.<br><br>
 It is a project conducted in subject **_Computer Graphics of department of Software of Gachon university._**<br>
