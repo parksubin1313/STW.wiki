@@ -50,6 +50,7 @@ During the user and chatbot talk, if the emotion analysis model detect depressin
 * Background
 
 We have prepared a chatbot function for those who do not have an acquaintance to share their concerns with, and those who are reluctant to share their concerns with them. According to a psychiatrist, there are three principles for consolation. The chatbot utterance part of the dataset we used includes them , so we expect the effect of sympathizing with and comforting the user's words appropriately for the situation.
+(*Reference : http://www.psychiatricnews.net/news/articleView.html?idxno=9111)
 
 * Implementation
 
