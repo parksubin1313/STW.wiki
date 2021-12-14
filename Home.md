@@ -23,8 +23,8 @@ The rate of depression in their 20s is rising sharply. So we investigated the ca
 3. Chatbot
 
 ***
-# The Bad Memory Eraser (나쁜 기억 지우개)
-![KakaoTalk_20211214_182451437](https://user-images.githubusercontent.com/94924853/145970540-31c77f50-1800-4c21-ab9f-49ac483f2ac8.jpg)<br>
+# The Bad Memory Eraser (나쁜 기억 지우개)<br><br><br>
+![KakaoTalk_20211214_182451437](https://user-images.githubusercontent.com/94924853/145970540-31c77f50-1800-4c21-ab9f-49ac483f2ac8.jpg)<br><br><br>
 
 **The Bad Memory Eraser** makes the user look at the situation objectively.
 If Users send their bad memories, It displays a random Good message. And Users are notified by push message at the day user set and have two choices. When the user selects ‘보관하기’, it is stored in the archive. 
