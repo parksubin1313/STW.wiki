@@ -11,7 +11,11 @@ It is a **_Graduation Project of department of Software of Gachon university._**
 **Share the worry** is the applicatoin that help people in their 20s who live with a lot of worries to gain the will and confidence to solve their own problems.<br><br>
 We have three fuctions, the Bad Memory Eraser(나쁜 기억 지우개), Diary and Chatbot.<br><br>
 ***
-# Features
+# the Bad Memory Eraser(나쁜 기억 지우개)
+
+* Backgroud
+
+* Implementation
 
 1. Single mode and double mode
    * In display.html, player can select single mode and double mode. In single mode, user can practice the game and enjoy the game with other players in dual mode.<br><br>
