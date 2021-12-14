@@ -37,7 +37,7 @@ The diary will be divided into a **personal diary** and a **shared diary**. A pe
 
 * Backgroud
 
-In a study related to actual self-esteem, as a result of writing a diary every day, self-esteem and psychological well-being increased. In order to maximize this effect, you need to be able to write steadily. And it turns out that the best thing for it is the diary. As such, we are seeing the expected effect of sharing concerns with people with similar concerns, deviating from comparison with others, solving concerns, and enhancing users' self-esteem through self-expression writing.
+In a study related to actual self-esteem, as a result of writing a diary every day, self-esteem and psychological well-being increased. In order to maximize this effect, you need to be able to write steadily. And it turns out that the best thing for it is the diary. As such, we are seeing the expected effect of sharing concerns with people with similar concerns, deviating from comparison with others, solving concerns, and enhancing users' self-esteem through self-expression writing.<br>
 (*Reference : https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002501144)
 
 * Implementation
@@ -47,15 +47,14 @@ We have built a web server. The web server created APIs made of FLASK in EC2 thr
 ***
 # Chatbot
 
-![image](https://user-images.githubusercontent.com/94924853/145975927-e1431716-aae3-4425-96d4-0f7b290e0c8e.png)
+![image](https://user-images.githubusercontent.com/94924853/145977578-6dea6bf7-a8a3-4cc5-97b2-b92141afdff4.png)
 
-**Diary** helps users improve their self-esteem to get out of depression and find ways to solve their problems.
-The diary will be divided into a **personal diary** and a **shared diary**. A personal diary is a place to record your day, and in the case of a shared diary, the host creates a shared diary of the topic he wants. In that way, users can participate in a shared diary with the same concerns as themselves through search and share their concerns with others.
+**Chatbot** provide the user with someone to share their concerns with.
+During the user and chatbot talk, if the emotion analysis model detect depressing and bad emotions during the user's utterance, the pop-up will work on its own, and when the user finishes the conversation, it will ask whether to save the chatbot's conversation in his personal diary and automatically save it.
 
 * Backgroud
 
-In a study related to actual self-esteem, as a result of writing a diary every day, self-esteem and psychological well-being increased. In order to maximize this effect, you need to be able to write steadily. And it turns out that the best thing for it is the diary. As such, we are seeing the expected effect of sharing concerns with people with similar concerns, deviating from comparison with others, solving concerns, and enhancing users' self-esteem through self-expression writing.
-(*Reference : https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002501144)
+We have prepared a chatbot function for those who do not have an acquaintance to share their concerns with, and those who are reluctant to share their concerns with them. According to a psychiatrist, there are three principles for consolation. The chatbot utterance part of the dataset we used includes them , so we expect the effect of sympathizing with and comforting the user's words appropriately for the situation.
 
 * Implementation
 
