@@ -24,7 +24,7 @@ The rate of depression in their 20s is rising sharply. So we investigated the ca
 
 ***
 # The Bad Memory Eraser (나쁜 기억 지우개)
-<br><br><br>
+<br><br>
 ![KakaoTalk_20211214_182451437](https://user-images.githubusercontent.com/94924853/145970540-31c77f50-1800-4c21-ab9f-49ac483f2ac8.jpg)<br><br><br>
 
 **The Bad Memory Eraser** makes the user look at the situation objectively.
