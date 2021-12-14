@@ -8,6 +8,10 @@ It is a **_Graduation Project of department of Software of Gachon university._**
 ***
 # Description
 
+*Motivation
+The rate of depression in their 20s is rising sharply. So we investigated the causes of depression among young people in their 20s. According to experts, the main reason is that stress caused by social factors such as employment difficulties is concentrated on young people. In particular, in the case of people in their 20s, they could see that they were worried that they were falling behind due to comparison, evaluation, and trauma of failure with others.
+
+*Goal
 **Share the worry** is the applicatoin that help people in their 20s who live with a lot of worries to gain the will and confidence to solve their own problems.<br><br>
 We have three fuctions, the bad memory eraser(나쁜 기억 지우개), Diary and Chatbot.<br><br>
 ***
