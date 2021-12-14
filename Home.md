@@ -15,7 +15,13 @@ The rate of depression in their 20s is rising sharply. So we investigated the ca
 * Our goal
 
 **Share the worry** is the applicatoin that help people in their 20s who live with a lot of worries to gain the will and confidence to solve their own problems.<br><br>
-We have three fuctions, the bad memory eraser(나쁜 기억 지우개), Diary and Chatbot.<br><br>
+
+* Functions
+
+1. The Bad Memory Eraser (나쁜 기억 지우개)
+2. Diary (personal / shared)
+3. Chatbot
+
 ***
 # The Bad Memory Eraser (나쁜 기억 지우개)
 ![KakaoTalk_20211214_182451437](https://user-images.githubusercontent.com/94924853/145970540-31c77f50-1800-4c21-ab9f-49ac483f2ac8.jpg)
