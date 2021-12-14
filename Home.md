@@ -74,6 +74,11 @@ The emotion classification model to automatically operate with bad memories in t
 (*Our chatbot github repository : https://github.com/jaehyuck521/Graduation-Project-chatbot-/wiki)
 
 ***
+# Project Video
+
+(유튜브 링크)
+
+***
 # Member Information
 
 - 장재혁 jjwjjw215@gmail.com
