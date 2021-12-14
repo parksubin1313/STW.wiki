@@ -4,7 +4,7 @@
 ![로고](https://user-images.githubusercontent.com/94924853/145967427-f871700f-4ff6-47e6-b090-26e37d9ee4e0.png)
 
 **Share the worry** is the application developed in Android studio.<br><br>
-It is a **Graduation Project** of department of Software of Gachon university._**<br>
+It is a **_Graduation Project of department of Software of Gachon university._**<br>
 ***
 # Description
 
