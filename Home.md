@@ -75,7 +75,7 @@ The emotion classification model to automatically operate with bad memories in t
 ***
 # Project Video
 
-(유튜브 링크)
+https://www.youtube.com/watch?v=QR5NV588M4I
 
 ***
 # Member Information
