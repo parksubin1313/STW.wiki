@@ -13,7 +13,7 @@ We have three fuctions, the bad memory eraser(나쁜 기억 지우개), Diary an
 ***
 # The Bad Memory Eraser (나쁜 기억 지우개)
 
-![Screenshot_1639313585](https://user-images.githubusercontent.com/94924853/145969650-1d1ba41c-0fd5-447c-b6cc-3d331dc4dbeb.png) ![Screenshot_1639312607](https://user-images.githubusercontent.com/94924853/145969652-1d40749a-49d7-477f-8afc-42fdea157ba5.png)
+![KakaoTalk_20211214_182230409](https://user-images.githubusercontent.com/94924853/145970112-5848b32b-a509-484e-be28-a625610e71a1.jpg)
 
 
 * Backgroud
