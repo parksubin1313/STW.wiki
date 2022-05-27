@@ -68,9 +68,9 @@ We have prepared a chatbot function for those who do not have an acquaintance to
 
 * Implementation
 
-We let the chatbot model learned based on Tensorflow and saved the model. We will upload this model to the ec2 server and link Android studios. 
+We let the chatbot model learned based on Pytorch and saved the model. We will upload this model to the ec2 server and link Android studios. 
 The emotion classification model to automatically operate with bad memories in the chatbot was taught with a dataset containing 30,000 utterances and emotions. The learning was conducted using GRU. We set standards for various emotions and divided them, and we learned the model by dividing the general emotions that would be sent to the bad memory eraser by 0 and not by 1.<br>
-(*Our chatbot github repository : https://github.com/jaehyuck521/Graduation-Project-chatbot-/wiki)
+(*Our chatbot github repository : https://github.com/jaehyuck521/STW-ChatbotModel/wiki)
 
 ***
 # Project Video
