@@ -69,7 +69,7 @@ We have prepared a chatbot function for those who do not have an acquaintance to
 * Implementation
 
 We let the chatbot model learned based on Pytorch and transformer saved the model. We uploaded this model to the ec2 server and link Android studios. <br>
-(*Our chatbot github repository : https://github.com/parksubin1313/STW/wiki)
+(*Our chatbot github repository : https://github.com/jaehyuck521/STW-ChatbotModel/wiki)
 
 ***
 # Project Video
