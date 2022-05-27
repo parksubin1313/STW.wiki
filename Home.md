@@ -78,6 +78,11 @@ We let the chatbot model learned based on Pytorch and transformer saved the mode
 It can be installed through the Google Play Store.
 
 ***
+# About Share The Worry (PPT)
+
+[About_ShareTheWorry.pptx](https://github.com/parksubin1313/STW/files/8784262/About_ShareTheWorry.pptx)
+
+***
 # Project Video
 
 https://www.youtube.com/watch?v=-BhmJwwwsHk
