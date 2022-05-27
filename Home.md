@@ -72,6 +72,12 @@ We let the chatbot model learned based on Pytorch and transformer saved the mode
 (*Our chatbot github repository : https://github.com/jaehyuck521/STW-ChatbotModel/wiki)
 
 ***
+
+# Installation
+
+It can be installed through the Google Play Store.
+
+***
 # Project Video
 
 https://www.youtube.com/watch?v=-BhmJwwwsHk
