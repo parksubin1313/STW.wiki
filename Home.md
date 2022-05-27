@@ -88,6 +88,11 @@ It can be installed through the Google Play Store.
 https://www.youtube.com/watch?v=-BhmJwwwsHk
 
 ***
+# 개인정보 처리 방침
+
+[개인정보처리방침.txt](https://github.com/parksubin1313/STW/files/8784279/default.txt)
+
+***
 # Member Information
 
 - 장재혁 jjwjjw215@gmail.com
