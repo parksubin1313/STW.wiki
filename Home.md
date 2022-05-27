@@ -57,7 +57,7 @@ We have built a web server. The web server created APIs made of FLASK in EC2 thr
 
 ***
 # Chatbot
-![image](https://user-images.githubusercontent.com/94924853/170637334-d7082526-1266-47e6-badf-53932b5b1b74.png)<br>
+![챗봇 위키](https://user-images.githubusercontent.com/94924853/170637334-d7082526-1266-47e6-badf-53932b5b1b74.png)<br>
 **Chatbot** provide the user with someone to share their concerns with.
 
 
