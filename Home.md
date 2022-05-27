@@ -57,9 +57,9 @@ We have built a web server. The web server created APIs made of FLASK in EC2 thr
 
 ***
 # Chatbot
-![image](https://user-images.githubusercontent.com/94924853/145977578-6dea6bf7-a8a3-4cc5-97b2-b92141afdff4.png)
+![image](https://user-images.githubusercontent.com/94924853/170637334-d7082526-1266-47e6-badf-53932b5b1b74.png)
 **Chatbot** provide the user with someone to share their concerns with.
-During the user and chatbot talk, if the emotion analysis model detect depressing and bad emotions during the user's utterance, the pop-up will work on its own, and when the user finishes the conversation, it will ask whether to save the chatbot's conversation in his personal diary and automatically save it.
+
 
 * Background
 
@@ -68,14 +68,13 @@ We have prepared a chatbot function for those who do not have an acquaintance to
 
 * Implementation
 
-We let the chatbot model learned based on Pytorch and saved the model. We will upload this model to the ec2 server and link Android studios. 
-The emotion classification model to automatically operate with bad memories in the chatbot was taught with a dataset containing 30,000 utterances and emotions. The learning was conducted using GRU. We set standards for various emotions and divided them, and we learned the model by dividing the general emotions that would be sent to the bad memory eraser by 0 and not by 1.<br>
-(*Our chatbot github repository : https://github.com/jaehyuck521/STW-ChatbotModel/wiki)
+We let the chatbot model learned based on Pytorch and transformer saved the model. We uploaded this model to the ec2 server and link Android studios. <br>
+(*Our chatbot github repository : https://github.com/parksubin1313/STW/wiki)
 
 ***
 # Project Video
 
-https://www.youtube.com/watch?v=QR5NV588M4I
+https://www.youtube.com/watch?v=-BhmJwwwsHk
 
 ***
 # Member Information
